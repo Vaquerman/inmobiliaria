@@ -1,0 +1,21 @@
+.color-fondo {
+    background-color: #4e9db5;
+}
+
+header {
+    display: flex;
+    background-color: #b0c9d3;
+    height: 100px;
+    width: 100%;
+    
+}
+
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: chocolate;
+    width: 100%;
+    list-style-type: none;
+}
